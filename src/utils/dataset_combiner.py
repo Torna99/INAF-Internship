@@ -58,18 +58,18 @@ if __name__ == "__main__":
     # output_csv_file = project_dir / "data/Background/Engineered_Datasets/combinedbg.csv"
 
     # input_directory = project_dir / "data/Background/Background_full"
-    # output_csv_file = project_dir / "data/Background/Engineered_Datasets/combinedbg_full.csv"
+    # output_csv_file = project_dir / "data/Engineered_Datasets/bg_H550_combined.csv"
     # combine_datasets(input_directory, output_csv_file)
 
-    n_samples_per_tgf = 1000
-    input_directory = project_dir / "data/TGF/TGF_different_directions/HELPix_TGF_LUT_H410"
-    output_csv_file = project_dir / "data/Engineered_Datasets/combinedtgfH410_sampled.csv"
-    combine_datasets(input_directory, output_csv_file, sample_size=n_samples_per_tgf)
+    # n_samples_per_tgf = 1000
+    # input_directory = project_dir / "data/TGF/TGF_different_directions/HELPix_TGF_LUT_H410"
+    # output_csv_file = project_dir / "data/Engineered_Datasets/combinedtgfH410_sampled.csv"
+    # combine_datasets(input_directory, output_csv_file, sample_size=n_samples_per_tgf)
 
-    # input_directory = project_dir / "data/Background/Background_primary_fixed"
-    # output_csv_file = project_dir / "data/Engineered_Datasets/bg_combined.csv"
-    # combine_datasets(input_directory, output_csv_file)
+    input_directory = project_dir / "data/Background/Background_primary_fixed_H550"
+    output_csv_file = project_dir / "data/Engineered_Datasets/bg_H550_combined.csv"
+    combine_datasets(input_directory, output_csv_file)
 
     # input_directory = project_dir / "data/Background/Background_H410_LowLim10keV"
-    # output_csv_file = project_dir / "data/Engineered_Datasets/bg_combined.csv"
+    # output_csv_file = project_dir / "data/Engineered_Datasets/bg_H410_combined.csv"
     # combine_datasets(input_directory, output_csv_file)
